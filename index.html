@@ -1,0 +1,97 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guia do Jabuti Fofinho</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-green-50 text-gray-800"><!-- NAVBAR --><header class="fixed w-full bg-green-700 text-white shadow z-50">
+  <div class="flex justify-between items-center p-4">
+    <h1 class="font-bold text-lg">🐢 Jabuti</h1>
+    <button id="menuBtn" class="md:hidden">☰</button>
+    <nav class="hidden md:flex gap-4">
+      <a href="#home">Home</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#habitat">Habitat</a>
+      <a href="#alimentacao">Alimentação</a>
+      <a href="#saude">Saúde</a>
+    </nav>
+  </div>
+  <div id="mobileMenu" class="hidden flex flex-col bg-green-600 p-4 md:hidden">
+    <a href="#home">Home</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#habitat">Habitat</a>
+    <a href="#alimentacao">Alimentação</a>
+    <a href="#saude">Saúde</a>
+  </div>
+</header><!-- HERO --><section id="home" class="pt-24 text-center p-6">
+  <h2 class="text-3xl font-bold mb-4">Guia Completo do Jabuti Fofinho 🐢</h2>
+  <p class="bg-yellow-200 p-4 rounded-lg">⚠️ Jabuti NÃO é tartaruga de água! Ele vive em terra.</p>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Red-footed_tortoise.jpg" class="mx-auto mt-4 rounded-2xl shadow-lg" />
+</section><!-- SOBRE --><section id="sobre" class="p-6">
+  <h2 class="text-2xl font-bold mb-4">Sobre o Jabuti 🐢</h2>
+  <div class="grid gap-4">
+    <div class="bg-white p-4 rounded-xl shadow">Jabuti-piranga é uma tartaruga terrestre.</div>
+    <div class="bg-white p-4 rounded-xl shadow">Jabuti vive na terra, cágado na água doce, tartaruga no mar.</div>
+    <div class="bg-white p-4 rounded-xl shadow">Possui casco alto e patas fortes.</div>
+  </div>
+</section><!-- HABITAT --><section id="habitat" class="p-6 bg-green-100">
+  <h2 class="text-2xl font-bold mb-4">Habitat Ideal 🌿</h2>
+  <div class="grid gap-4">
+    <div class="card">✔️ Terra, areia e folhas</div>
+    <div class="card">✔️ Área com sombra</div>
+    <div class="card">✔️ Abrigo para se esconder</div>
+    <div class="bg-red-200 p-4 rounded-xl">❌ Nunca coloque em água!</div>
+  </div>
+</section><!-- ÁGUA --><section class="p-6">
+  <h2 class="text-2xl font-bold mb-4">Água 💧</h2>
+  <p>Use apenas recipiente raso para beber. Nunca deixe submerso.</p>
+</section><!-- ALIMENTAÇÃO --><section id="alimentacao" class="p-6 bg-green-100">
+  <h2 class="text-2xl font-bold mb-4">Alimentação 🍎</h2>
+  <ul class="list-disc ml-6">
+    <li>Frutas: mamão, banana, melancia</li>
+    <li>Verduras: couve, alface</li>
+    <li>Legumes</li>
+  </ul>
+  <div class="bg-red-200 p-4 mt-4 rounded-xl">❌ Evite alimentos industrializados</div>
+</section><!-- LUZ --><section class="p-6">
+  <h2 class="text-2xl font-bold mb-4">Luz e Temperatura ☀️</h2>
+  <p>Precisa de sol natural diariamente.</p>
+</section><!-- SAÚDE --><section id="saude" class="p-6 bg-green-100">
+  <h2 class="text-2xl font-bold mb-4">Saúde 🩺</h2>
+  <ul class="list-disc ml-6">
+    <li>Casco deve ser duro</li>
+    <li>Sem tinta</li>
+    <li>Procure veterinário se estiver parado</li>
+  </ul>
+</section><!-- LIMPEZA --><section class="p-6">
+  <h2 class="text-2xl font-bold mb-4">Limpeza 🧼</h2>
+  <p>Troque água e limpe o ambiente regularmente.</p>
+</section><!-- CRESCIMENTO --><section class="p-6 bg-green-100">
+  <h2 class="text-2xl font-bold mb-4">Crescimento 📏</h2>
+  <p>Pode viver décadas e crescer bastante.</p>
+</section><!-- CURIOSIDADES --><section class="p-6">
+  <h2 class="text-2xl font-bold mb-4">Curiosidades 🧠</h2>
+  <p>São animais tranquilos e curiosos.</p>
+</section><!-- DICAS --><section class="p-6 bg-green-100">
+  <h2 class="text-2xl font-bold mb-4">Dicas Extras ⭐</h2>
+  <p>Não coloque na água e dê espaço para explorar.</p>
+</section><!-- GALERIA --><section class="p-6">
+  <h2 class="text-2xl font-bold mb-4">Galeria 🖼️</h2>
+  <div class="grid grid-cols-2 gap-4">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Red-footed_tortoise.jpg" class="rounded-xl" />
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Red_footed_tortoise.JPG" class="rounded-xl" />
+  </div>
+</section><!-- FOOTER --><footer class="bg-green-700 text-white text-center p-4">
+  <p>Feito com 💚 para cuidar do seu jabuti</p>
+</footer><script>
+  const btn = document.getElementById('menuBtn');
+  const menu = document.getElementById('mobileMenu');
+  btn.addEventListener('click', () => {
+    menu.classList.toggle('hidden');
+  });
+</script></body>
+</html>
